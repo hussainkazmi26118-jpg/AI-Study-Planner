@@ -1,6 +1,6 @@
 # My AI Study Planner
 
-This beginner-friendly project is part of Bano Qabil Generative AI, Week 02 Wednesday.
+A Python Flask-based Study Planner web application that helps students create personalized study schedules based on their learning goals, available study days, and daily study hours. Includes weekly study plans and downloadable study schedules.
 
 ## Run
 Open this folder in VS Code, open a terminal, and run:
