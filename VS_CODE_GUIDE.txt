@@ -1,0 +1,46 @@
+AI STUDY PLANNER - VS CODE QUICK START
+======================================
+
+1. Extract the ZIP file.
+2. Open VS Code.
+3. Choose File > Open Folder.
+4. Select the extracted ai-study-planner folder.
+5. Open Terminal > New Terminal.
+6. Check Python:
+      py --version
+7. Run the program:
+      py planner.py
+8. Enter your name, learning goal, study days (1-7), and daily study hours.
+9. After it finishes, check study_plan.txt and README.md in the same folder.
+
+TEST CASES FROM THE CLASS GUIDE
+-------------------------------
+Test 1:
+  Name: Ayesha
+  Goal: Python for AI
+  Days: 5
+  Hours per day: 2
+  Expected weekly total: 10 hours
+
+Test 2:
+  Name: Bilal
+  Goal: Prompt Engineering
+  Days: 3
+  Hours per day: 1.5
+  Expected weekly total: 4.5 hours
+
+TROUBLESHOOTING
+---------------
+- If `py` is not recognized, try `python planner.py`.
+- If planner.py is not found, make sure VS Code opened the extracted project folder.
+- If an invalid value is entered, the program asks again.
+- Generated files are saved beside planner.py.
+
+GITHUB
+------
+Create a repository named ai-study-planner and upload:
+  planner.py
+  study_plan.txt
+  README.md
+
+GitHub shares the source files; it does not host this terminal program as a live website.

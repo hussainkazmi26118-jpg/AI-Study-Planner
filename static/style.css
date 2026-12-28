@@ -1,0 +1,171 @@
+css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    color: #26324b;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #273cbb, #7546d8);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.form-card, .result-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #3549bc;
+    margin-bottom: 12px;
+}
+
+.form-card > p {
+    color: #777;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 16px 0 7px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6dcec;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #fff;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #5266d5;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 22px;
+    background: #4659c9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #293ca8;
+    transform: translateY(-2px);
+}
+
+.error {
+    background: #ffe6e6;
+    color: #b42318;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.result-card h3 {
+    margin: 18px 0 10px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stats div {
+    background: #edf0ff;
+    padding: 18px 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stats h3 {
+    color: #4659c9;
+    font-size: 27px;
+    margin: 0;
+}
+
+.stats p {
+    font-size: 13px;
+}
+
+.schedule-item {
+    background: #f5f6ff;
+    border-left: 4px solid #5266d5;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 6px;
+}
+
+.schedule-item p {
+    margin: 5px 0;
+}
+
+.schedule-item span {
+    color: #4659c9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card, .result-card {
+        padding: 20px;
+    }
+}
